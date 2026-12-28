@@ -45,15 +45,14 @@
 
 ### 🖥 ScreenSave
 
-Windows에서 문서를 등록하고 작업 세션을 저장·복원하는 데스크톱 애플리케이션
+여러 문서로 이루어진 작업 환경을 저장하고 순서대로 다시 여는 Windows 데스크톱 애플리케이션 (개인 프로젝트)
 
-- 문서 등록, 검색, 태그 및 날짜 필터 기능
-- 여러 문서를 하나의 작업 세션으로 저장하고 순서대로 복원
-- HWP/HWPX 창 제목 분석 및 Word COM 연동을 통한 열린 문서 감지
-- SQLite 기반 로컬 데이터 관리
-- WPF와 MVVM 구조를 활용한 데스크톱 UI 구성
+- 창 제목·잠금 파일·COM 연동을 활용한 열린 문서 감지 및 플러그인 구조 설계
+- SQLite 기반 작업 세션 저장·순차 복원 및 성공·누락·실패 처리
+- FileSystemWatcher와 이벤트 지연 처리, 주기적인 재검사를 통한 파일 인덱스 관리
+- WPF/MVVM 기반 문서 검색·관리 UI 및 시스템 트레이 연동
 
-**Stack:** C# · .NET 8 · WPF · SQLite
+**Stack:** C# · .NET 8 · WPF · MVVM · EF Core · SQLite
 
 [Repository](https://github.com/HappySnupy/screensave)
 
