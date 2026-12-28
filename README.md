@@ -26,15 +26,19 @@
 
 ### ✈️ TripScript
 
-여행 중 발생하는 지출과 영수증을 관리하고 정산하는 Flutter 애플리케이션
+해외여행의 영수증·환율·카드 수수료와 품목별 부담액을 관리하는 Flutter 정산 앱
 
-- 프론트엔드 대부분과 UX 개선 담당
-- 영수증 이미지에서 데이터를 추출하는 과정을 Gemini API 기반으로 구성
-- 해외 결제 수수료 및 환율 계산 과정을 사용자가 확인할 수 있도록 UI 개선
-- 영수증 편집 과정에서 불필요한 입력과 중복 요소 제거
-- 앱 구조 설정, API 설계 초안 및 개발 가이드 작성에 참여
+**담당:** 프론트엔드 대부분과 UX 개선, 앱 구조 설정, API 설계 초안 및 개발 가이드 작성 참여
 
-**Stack:** Flutter · Dart · Gemini API
+- 영수증 인식 결과를 확인·수정하는 입력 흐름 구성
+- 해외결제 환율·수수료 계산 과정을 확인할 수 있도록 UI 개선
+- 영수증 편집의 불필요한 입력과 중복 요소 정리
+
+**프로젝트 기능:** Gemini 기반 영수증 인식, 품목별 수량 배분, 원래 부담 흐름·최종 상계 정산, 카카오톡 공유
+
+**Stack:** Flutter · Dart · Provider · REST API / 팀 백엔드: FastAPI · SQLite · Gemini API
+
+[공개 저장소](https://github.com/TripScript-ALL/TripScript) · [앱 소개](https://github.com/TripScript-ALL/TripScript/blob/main/frontend/docs/app_introduction.md)
 
 ---
 
